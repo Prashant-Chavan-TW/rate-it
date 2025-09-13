@@ -1,0 +1,109 @@
+.app-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+button {
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button.btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+button.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.review-item {
+    display: inline-block;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.review-item-actions {
+    margin-top: 15px;
+}
+
+.review-item-actions .btn-edit {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.review-item-actions .btn-edit:hover {
+    background-color: #d39e00;
+}
+
+.review-item-actions .btn-delete {
+    background-color: #dc3545;
+    color: white;
+    margin-left: 10px;
+}
+
+.review-item-actions .btn-delete:hover {
+    background-color: #c82333;
+}
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.review-form .form-group {
+    margin-bottom: 15px;
+}
+
+.review-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.review-form input,
+.review-form textarea,
+.review-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.review-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.search-input {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid gray;
+    margin-left: 40rem;
+    border-radius: 5px;
+}
